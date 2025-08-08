@@ -1,0 +1,10 @@
+../Core/peripheral/ICM20948/ICM.c:10:6:ICM20948_WriteReg	32	static
+../Core/peripheral/ICM20948/ICM.c:15:9:ICM20948_ReadReg	40	static
+../Core/peripheral/ICM20948/ICM.c:21:6:ICM20948_Init	32	static
+../Core/peripheral/ICM20948/ICM.c:54:6:ICM20948_ReadMulti	40	static
+../Core/peripheral/ICM20948/ICM.c:61:6:ICM20948_ReadAccel	24	static
+../Core/peripheral/ICM20948/ICM.c:71:6:ICM20948_ReadGyro	24	static
+../Core/peripheral/ICM20948/ICM.c:81:6:ICM20948_ReadData	16	static
+../Core/peripheral/ICM20948/ICM.c:92:6:ICM20948_ReadDataIntPin	16	static
+../Core/peripheral/ICM20948/ICM.c:102:6:ICM20948_Print	16	static
+../Core/peripheral/ICM20948/ICM.c:110:6:ICM20948_SetIntPin	16	static

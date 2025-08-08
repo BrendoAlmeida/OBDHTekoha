@@ -1,0 +1,14 @@
+../Core/peripheral/LoRa/LoRa.c:26:7:LoRa_init	48	static
+../Core/peripheral/LoRa/LoRa.c:81:6:LoRa_setMode	16	static
+../Core/peripheral/LoRa/LoRa.c:114:6:LoRa_waitAUXHigh	24	static
+../Core/peripheral/LoRa/LoRa.c:126:6:LoRa_config	24	static
+../Core/peripheral/LoRa/LoRa.c:167:6:LoRa_readConfig	24	static
+../Core/peripheral/LoRa/LoRa.c:210:6:LoRa_saveConfig	24	static
+../Core/peripheral/LoRa/LoRa.c:249:6:LoRa_send	32	static
+../Core/peripheral/LoRa/LoRa.c:260:13:LoRa_receive	280	static
+../Core/peripheral/LoRa/LoRa.c:295:6:LoRa_Start_Listening	16	static
+../Core/peripheral/LoRa/LoRa.c:305:6:LoRa_callback	16	static
+../Core/peripheral/LoRa/LoRa.c:322:6:LoRa_Stop_Listening	16	static
+../Core/peripheral/LoRa/LoRa.c:327:6:LoRa_Ready	24	static
+../Core/peripheral/LoRa/LoRa.c:335:6:LoRa_selfTest	32	static
+../Core/peripheral/LoRa/LoRa.c:354:6:LoRa_SendData	280	static

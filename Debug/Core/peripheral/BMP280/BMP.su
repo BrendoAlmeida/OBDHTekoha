@@ -1,0 +1,8 @@
+../Core/peripheral/BMP280/BMP.c:10:6:BMP_check	32	static
+../Core/peripheral/BMP280/BMP.c:36:6:BMP_init	40	static
+../Core/peripheral/BMP280/BMP.c:65:7:BMP_compensateTemperature	24	static
+../Core/peripheral/BMP280/BMP.c:75:7:BMP_compensatePressure	328	static
+../Core/peripheral/BMP280/BMP.c:99:6:BMP_interpretData	24	static
+../Core/peripheral/BMP280/BMP.c:113:6:BMP_print	16	static
+../Core/peripheral/BMP280/BMP.c:120:6:readCalibrationData	56	static
+../Core/peripheral/BMP280/BMP.c:152:6:BMP_read	32	static

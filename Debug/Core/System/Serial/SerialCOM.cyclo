@@ -1,0 +1,4 @@
+../Core/System/Serial/SerialCOM.c:13:6:SerialCom_Init	1
+../Core/System/Serial/SerialCOM.c:21:6:SerialCom_SendReadyAndReceive	4
+../Core/System/Serial/SerialCOM.c:33:6:SerialCom_WaitForResponse	3
+../Core/System/Serial/SerialCOM.c:54:6:SerialCom_callback	5

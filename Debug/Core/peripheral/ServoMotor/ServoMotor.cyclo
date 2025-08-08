@@ -1,0 +1,4 @@
+../Core/peripheral/ServoMotor/ServoMotor.c:10:8:Servo_Move	6
+../Core/peripheral/ServoMotor/ServoMotor.c:19:8:Servo_AbreAntena	2
+../Core/peripheral/ServoMotor/ServoMotor.c:27:8:Servo_FechaAntena	2
+../Core/peripheral/ServoMotor/ServoMotor.c:35:8:Servo_Init	1

@@ -1,0 +1,15 @@
+../Core/System/Telemetry/Telemetry.c:19:7:LoRa_start	1
+../Core/System/Telemetry/Telemetry.c:44:12:Telemetry_init	1
+../Core/System/Telemetry/Telemetry.c:62:12:Telemetry_parse	6
+../Core/System/Telemetry/Telemetry.c:97:12:Telemetry_receiveFunc	6
+../Core/System/Telemetry/Telemetry.c:124:12:Telemetry_setBMP	1
+../Core/System/Telemetry/Telemetry.c:129:12:Telemetry_setGPS	1
+../Core/System/Telemetry/Telemetry.c:134:12:Telemetry_setICM	1
+../Core/System/Telemetry/Telemetry.c:139:12:Telemetry_setLoRa	1
+../Core/System/Telemetry/Telemetry.c:144:12:Telemetry_setServo	1
+../Core/System/Telemetry/Telemetry.c:149:12:Telemetry_send	4
+../Core/System/Telemetry/Telemetry.c:162:12:Telemetry_receive	2
+../Core/System/Telemetry/Telemetry.c:173:12:Telemetry_startListening	2
+../Core/System/Telemetry/Telemetry.c:181:12:Telemetry_stopListening	2
+../Core/System/Telemetry/Telemetry.c:188:12:Telemetry_callback	3
+../Core/System/Telemetry/Telemetry.c:198:6:Telemetry_Ready	2
